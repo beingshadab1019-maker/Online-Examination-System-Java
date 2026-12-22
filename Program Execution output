@@ -1,0 +1,64 @@
+========================================
+       ONLINE EXAMINATION SYSTEM
+========================================
+
+Enter Username:shadab
+Login Successful!
+
+Exam Started!
+----------------------------------------
+
+1. Which language is platform independent?
+A. C
+B. Java
+C. C++
+D. Python
+
+Enter your answer: B
+
+2. Which keyword creates an object?
+A. class
+B. static
+C. new
+D. void
+
+Enter your answer: C
+
+3. What is the extension of Java files?
+A. .txt
+B. .java
+C. .class
+D. .html
+
+Enter your answer: B
+
+4. Which method is the entry point in Java?
+A. start()
+B. run()
+C. main()
+D. print()
+
+Enter your answer: C
+
+5. Which company developed Java?
+A. Microsoft
+B. Google
+C. Sun Microsystems
+D. Apple
+
+Enter your answer: C
+
+========================================
+          EXAMINATION RESULT
+========================================
+
+Student Name: student
+Total Questions: 5
+Correct Answers: 5
+Wrong Answers: 0
+Percentage: 100.0%
+Result: PASS
+
+========================================
+       EXAM COMPLETED SUCCESSFULLY
+========================================
